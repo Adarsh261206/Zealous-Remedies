@@ -1,0 +1,21 @@
+# Documentation files
+*.md
+!README.md
+
+# Development files
+.npm-cache
+node_modules/.cache
+
+# IDE files
+.vscode
+.idea
+
+# Test files
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Local environment
+.env.local
+.env*.local
